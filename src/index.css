@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap");
+@import "./theme.css";
+@import "tailwindcss";
+
+:root {
+  font-family: "Titillium Web", "LXGW Wenkai Mono TC", sans-serif;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-variant-numeric: tabular-nums;
+  scroll-behavior: smooth;
+  --max-width: 1740px;
+}
+
+@layer base {
+  * {
+    @apply scrollbar-thin scrollbar-thumb-accent-200 min-h-0 divide-frame divide-dashed min-w-0;
+  }
+  button:hover {
+    cursor: pointer;
+  }
+
+  @media (hover: hover) {
+    *:hover {
+      @apply scrollbar-thumb-accent-300;
+    }
+  }
+}
+
+@media (width < 64rem) {
+  :root {
+    --text-xs: 11px;
+    --text-sm: 13px;
+    --text-base: 15px;
+    --text-lg: 17px;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
