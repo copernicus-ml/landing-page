@@ -5,9 +5,17 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/src/style.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" src="src/observatory.ts" defer></script>
     <title>landing-page</title>
   </head>
   <body>
-    <main>Hello</main>
+    <main>
+      <section class="stage" data-scene="0">
+        <div class="art" aria-hidden="true">
+          <canvas class="observatory-frame"></canvas>
+          <canvas class="observatory-frame" hidden></canvas>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
