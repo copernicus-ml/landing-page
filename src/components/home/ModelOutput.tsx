@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+
 const strategyContents = [
   ["selections", "topK"],
   ["buy", "tM"],
@@ -34,21 +36,22 @@ const modelSignals = [
 ];
 
 export default function ModelOutput() {
+  const { t } = useTranslation("home");
   return (
     <div
       id="model_output"
       className="max-w-64 peer divide-y flex flex-col absolute top-0 left-0 bg-background z-20 -translate-x-full transition-transform duration-100 h-full data-[visible=true]:translate-x-0 data-[visible=true]:shadow-2xl md:data-[visible=true]:shadow-none md:static md:translate-0"
     >
-      <h2 className="py-1 text-sm text-center bg-accent-100">Trade Strategy</h2>
+      <h2 className="py-1 text-sm text-center bg-accent-100">{t("strategy")}</h2>
       <div className="px-3 py-2 flex flex-col gap-1">
         {strategyContents.map(([title, value]) => (
           <div key={`model-output-${title}`} className="flex text-sm justify-between">
-            <p>{title}</p>
-            <p>{value}</p>
+            <p>{t(title)}</p>
+            <p>{t(value)}</p>
           </div>
         ))}
         <div className="text-xs text-accent-400 mt-2">
-          <p>{"note"}</p>
+          <p>{t("tFootNote")}</p>
         </div>
       </div>
       <h2 className="py-1 text-sm text-center bg-accent-100">Model Signal</h2>
@@ -59,13 +62,13 @@ export default function ModelOutput() {
             className="px-4 py-2 flex flex-col gap-1 min-h-fit"
           >
             <div className="text-xs font-semibold flex gap-3">
-              <p className="text-price-down">{`buy ${strategy[0][0]}`}</p>
-              <p className="text-blue">{`sell ${strategy[0][1]}`}</p>
+              <p className="text-price-down">{`${t("buy")} ${strategy[0][0]}`}</p>
+              <p className="text-blue">{`${t("sell")} ${strategy[0][1]}`}</p>
             </div>
             <div>
               <div className="flex justify-between items-center text-sm text-accent-400 pb-1">
-                <p>{"symbol"}</p>
-                <p>{"score"}</p>
+                <p>{t("symbol")}</p>
+                <p>{t("score")}</p>
               </div>
               {strategy.map((signal) => (
                 <div
