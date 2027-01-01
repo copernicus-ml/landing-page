@@ -4,7 +4,7 @@ import { createRootRoute, Outlet } from "@tanstack/react-router";
 
 const RootLayout = () => (
   <div className="flex flex-col h-full divide-y overflow-x-hidden">
-    <div className="w-full h-10 flex justify-center">
+    <div className="w-full h-11 flex justify-center">
       <Header />
     </div>
     <div className="flex-1 flex justify-center">
