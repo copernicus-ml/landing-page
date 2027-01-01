@@ -1,6 +1,6 @@
 import XAxis from "../ui/XAxis";
 import YAxis from "../ui/YAxis";
-import { backtestData } from "./backtest-data";
+import { backtestData } from "./model-data";
 import {
   colorPalette,
   digitToPercent,

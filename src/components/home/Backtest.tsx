@@ -17,7 +17,10 @@ export default function Backtest() {
   const plotWidth = plotSize.width;
 
   return (
-    <div className="border-dashed divide-y w-full flex-1" ref={plotContainerRef}>
+    <div
+      className="animate-drop-in-mid border-dashed divide-y w-full flex-1 bg-background"
+      ref={plotContainerRef}
+    >
       <div className="w-full flex justify-end items-center">
         <div className="flex items-center text-sm divide-x overflow-hidden border-l border-frame border-dashed">
           {headerSelections.map((opt, i) => (

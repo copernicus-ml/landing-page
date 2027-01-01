@@ -17,7 +17,7 @@ const segments = {
 export default function ModelInfo() {
   const { t } = useTranslation("home");
   return (
-    <div className="sm:divide-y">
+    <div className="sm:divide-y bg-background animate-drop-in">
       <div className="flex flex-col gap-2 md:gap-0 sm:flex-row min-h-17 px-4 items-center w-full justify-between py-2 md:py-0">
         <div className="flex flex-col gap-2 md:gap-0 sm:flex-row min-h-17 px-4 items-center w-full justify-between py-2 md:py-0">
           <div className="flex flex-col md:items-start items-center">
