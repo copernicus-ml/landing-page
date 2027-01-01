@@ -28,6 +28,7 @@
   --animate-drop-in-mid: drop-in-mid 1300ms ease-in-out;
 
   --shadow-start: 0 25px 50px -12px var(--color-accent-400);
+  --window-max-width: 2100px;
 
   @keyframes drop-in {
     0% {
@@ -42,7 +43,7 @@
 
   @keyframes drop-in-mid {
     0% {
-      transform: translateX(-50px) translateY(-50px);
+      transform: translateX(-30px) translateY(-50px);
       box-shadow: var(--shadow-start);
     }
     100% {
@@ -53,7 +54,7 @@
 
   @keyframes drop-in-far {
     0% {
-      transform: translateX(-80px) translateY(-80px);
+      transform: translateX(-30px) translateY(-80px);
       box-shadow: var(--shadow-start);
     }
     100% {
@@ -83,4 +84,9 @@ html.dark {
   --color-accent-300: oklch(37% 0.013 285.805);
   --color-accent-400: oklch(55.2% 0.016 285.938);
   --color-accent-500: oklch(70.5% 0.015 286.067);
+}
+
+::selection {
+  background-color: var(--color-blue);
+  color: var(--color-background);
 }

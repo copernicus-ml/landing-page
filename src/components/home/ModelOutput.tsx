@@ -40,7 +40,7 @@ export default function ModelOutput() {
   return (
     <div
       id="model_output"
-      className="animate-drop-in-far max-w-64 peer divide-y flex flex-col absolute top-0 left-0 invisible bg-background z-20 -translate-x-full transition-transform duration-100 h-full md:static md:visible md:translate-0"
+      className="animate-drop-in-mid max-w-64 peer divide-y flex flex-col absolute top-0 left-0 invisible bg-background z-20 -translate-x-full transition-transform duration-100 h-full md:static md:visible md:translate-0"
     >
       <h2 className="py-1 text-sm text-center bg-accent-100">{t("strategy")}</h2>
       <div className="px-3 py-2 flex flex-col gap-1">

@@ -18,7 +18,7 @@ export default function Backtest() {
 
   return (
     <div
-      className="animate-drop-in-mid border-dashed divide-y w-full flex-1 bg-background"
+      className="animate-drop-in-far border-dashed divide-y w-full flex-1 bg-background"
       ref={plotContainerRef}
     >
       <div className="w-full flex justify-end items-center">
